@@ -8,7 +8,7 @@ Repositório com meus estudos do curso de Java e POO do Nélio Alves (Udemy).
 > Os capítulos 1 a 7 já foram estudados antes; o registro começa no capítulo 8.
 
 ## Progresso
-- [ ] Capítulo 8 - 
+- [ ] Capítulo 8 - Introdução à programação orientada a objetos
 - [ ] Capítulo 9 - 
 - [ ] Capítulo 10 - 
 
